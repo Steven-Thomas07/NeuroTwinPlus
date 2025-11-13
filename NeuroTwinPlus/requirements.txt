@@ -1,0 +1,11 @@
+streamlit
+plotly
+pandas
+numpy
+pyttsx3
+openpyxl
+matplotlib
+networkx
+scikit-learn
+opencv-python
+fer

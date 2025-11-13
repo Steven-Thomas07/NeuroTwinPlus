@@ -1,0 +1,25 @@
+# TODO List for NeuroTwinPlus Project Creation
+
+- [x] Create requirements.txt
+- [x] Create neuro_twin_plus.py
+- [x] Create twin/builder.py
+- [x] Create predictor/risk.py
+- [x] Create predictor/mood_cluster.py
+- [x] Create predictor/forecast.py
+- [x] Create twin/graph_builder.py
+- [x] Create assistant/chatbot.py
+- [x] Create vision/emotion_detector.py
+- [x] Create brain/renderer.py
+- [x] Create dashboard/app.py
+- [x] Create data/sample_mood_log.csv
+- [x] Create run.bat
+- [x] Create run.sh
+- [x] Create config/settings.json
+- [x] Create README.md
+- [x] Create empty files: brain/animator.py, brain/model.glb, twin/diary_parser.py, models/lstm_brain.pt, logs/neurotwin.log, reports/summary.pdf
+- [x] Fix emotion detection (replaced with placeholder)
+- [x] Install missing dependencies (altair, pyarrow)
+- [x] Test main script execution (builds twin, calculates risk, launches dashboard)
+- [x] Test Streamlit app launch in headless mode (serves on localhost:8502)
+- [x] Verify HTML response from Streamlit server
+- [x] Confirm project structure is complete
